@@ -74,3 +74,4 @@ node factory.mjs test 1.2
 | step-27 | [7.2 · Репетируйте відкат](steps/7.2.mjs) | [Промпт](prompts/7.2.md) · [MP4](runs/7.2/run.mp4) · [Журнал](runs/7.2/events.jsonl) | 1 |
 | step-28 | [7.3 · Виміряйте нестабільність CI](steps/7.3.mjs) | [Промпт](prompts/7.3.md) · [MP4](runs/7.3/run.mp4) · [Журнал](runs/7.3/events.jsonl) | 2 |
 | step-29 | [8.1 · Обмежте чергу рев’ю](steps/8.1.mjs) | [Промпт](prompts/8.1.md) · [MP4](runs/8.1/run.mp4) · [Журнал](runs/8.1/events.jsonl) | 1 |
+| step-30 | [8.2 · Перевірте передачу знань](steps/8.2.mjs) | [Промпт](prompts/8.2.md) · [MP4](runs/8.2/run.mp4) · [Журнал](runs/8.2/events.jsonl) | 1 |
