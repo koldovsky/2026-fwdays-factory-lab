@@ -54,3 +54,4 @@ node factory.mjs test 1.2
 | step-07 | [2.4 · Розділяйте контексти](steps/2.4.mjs) | [Промпт](prompts/2.4.md) · [MP4](runs/2.4/run.mp4) · [Журнал](runs/2.4/events.jsonl) | 1 |
 | step-08 | [3.1 · Доручіть переходи контролеру](steps/3.1.mjs) | [Промпт](prompts/3.1.md) · [MP4](runs/3.1/run.mp4) · [Журнал](runs/3.1/events.jsonl) | 2 |
 | step-09 | [3.2 · Спершу дешеві перевірки](steps/3.2.mjs) | [Промпт](prompts/3.2.md) · [MP4](runs/3.2/run.mp4) · [Журнал](runs/3.2/events.jsonl) | 1 |
+| step-10 | [3.3 · Обмежте цикл виправлень](steps/3.3.mjs) | [Промпт](prompts/3.3.md) · [MP4](runs/3.3/run.mp4) · [Журнал](runs/3.3/events.jsonl) | 1 |
