@@ -2,6 +2,10 @@
 
 З однієї функції імпорту адреси будуємо контролер приймання. У кожному коміті з’являється одна нова перевірка з робочим і дефектним набором даних. Теги задають порядок заняття. Агентні вправи виконувалися паралельно в п’яти сеансах T3 Code з GPT-6.3 Astra, по одному завданню за раз у кожному сеансі. Час записів відповідає реальним прогонам.
 
+[Лабораторія на сайті курсу](https://koldovsky.github.io/2026-crash-course-software-factories/factory.html) · [Офлайн-програвач](player.html)
+
+Для перегляду без мережі відкрийте player.html у браузері з локального клону. Встановлення пакетів для відео не потрібне. Якщо браузер обмежив доступ до буфера обміну, кнопка виділить текст для ручного копіювання.
+
 ## Як запустити
 
 Потрібні Git, Node.js 24, npm і Python 3 із командою `python` для 9.4. Перший запуск npm завантажує Chromium для 4.5 та 4.6. У Linux за потреби встановіть системні бібліотеки для Chromium. Після встановлення перевірки працюють локально, без ключів і викликів моделі.
@@ -10,6 +14,7 @@
 git clone https://github.com/koldovsky/2026-fwdays-factory-lab.git
 cd 2026-fwdays-factory-lab
 npm ci
+npx playwright install chromium
 node public.test.mjs
 node csv.mjs
 node factory.mjs test
@@ -39,6 +44,13 @@ node factory.mjs test 1.2
 Для окремого запису на Windows потрібні Python, Pillow і ffmpeg у PATH. У чистій гілці з попереднього тегу додайте відповідний файл prompts із main. Запустіть `python record.py`, а в іншому терміналі `node capture.mjs begin 1.2`. Після реалізації виконайте `node capture.mjs check 1.2`. Зачекайте, доки реєстратор надрукує шлях готового MP4. Для одного кроку після цього завершіть процес Ctrl+C. Для інших ОС задайте LAB_FONT_SEGOEUI, LAB_FONT_SEGOEUIB, LAB_FONT_CONSOLA і LAB_FONT_CONSOLAB зі шляхами до шрифтів.
 
 Локальні процеси, файлові операції, Chromium і Python запускаються реально. Відповіді ролей, рахунки, журнал CI, зовнішні дозволи, сповіщення й релізи представлені навчальними даними. Для кожного прикладу перевірте коментарі та джерела вхідних даних у коді. Виконуйте лише перевірений код в ізольованому середовищі.
+
+## Маршрут для демонстрації
+
+1. [1.2](https://koldovsky.github.io/2026-crash-course-software-factories/factory.html#p1-2) · Вилучіть перевірку з вимоги. Чи можна починати роботу?
+2. [3.1](https://koldovsky.github.io/2026-crash-course-software-factories/factory.html#p3-1) · Порівняйте невдалий циклічний імпорт і виправлену спробу.
+3. [4.5](https://koldovsky.github.io/2026-crash-course-software-factories/factory.html#p4-5) · Повний масив у Node, але в браузері зникло поле.
+4. [9.4](https://koldovsky.github.io/2026-crash-course-software-factories/factory.html#p9-4) · Перенесіть контракт на Python і знайдіть розбіжність.
 
 ## Покрокова історія
 
