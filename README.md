@@ -61,3 +61,4 @@ node factory.mjs test 1.2
 | step-14 | [4.4 · Вимагайте відтворення](steps/4.4.mjs) | [Промпт](prompts/4.4.md) · [MP4](runs/4.4/run.mp4) · [Журнал](runs/4.4/events.jsonl) | 1 |
 | step-15 | [4.5 · Поєднуйте рівні тестів](steps/4.5.mjs) | [Промпт](prompts/4.5.md) · [MP4](runs/4.5/run.mp4) · [Журнал](runs/4.5/events.jsonl) | 1 |
 | step-16 | [4.6 · Дайте безпечний перегляд](steps/4.6.mjs) | [Промпт](prompts/4.6.md) · [MP4](runs/4.6/run.mp4) · [Журнал](runs/4.6/events.jsonl) | 1 |
+| step-17 | [4.7 · Перевіряйте структуру](steps/4.7.mjs) | [Промпт](prompts/4.7.md) · [MP4](runs/4.7/run.mp4) · [Журнал](runs/4.7/events.jsonl) | 1 |
