@@ -46,3 +46,4 @@ node factory.mjs test 1.2
 | --- | --- | --- | --- |
 
 | step-01 | [1.1 · Погоджуйте версію вимоги](steps/1.1.mjs) | [Промпт](prompts/1.1.md) · [MP4](runs/1.1/run.mp4) · [Журнал](runs/1.1/events.jsonl) | 2 |
+| step-02 | [1.2 · Дайте кожній вимозі тест](steps/1.2.mjs) | [Промпт](prompts/1.2.md) · [MP4](runs/1.2/run.mp4) · [Журнал](runs/1.2/events.jsonl) | 1 |
