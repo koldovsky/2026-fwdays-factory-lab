@@ -67,3 +67,4 @@ node factory.mjs test 1.2
 | step-20 | [5.3 · Прив’яжіть дозвіл до SHA](steps/5.3.mjs) | [Промпт](prompts/5.3.md) · [MP4](runs/5.3/run.mp4) · [Журнал](runs/5.3/events.jsonl) | 1 |
 | step-21 | [5.4 · Захистіть правила CI](steps/5.4.mjs) | [Промпт](prompts/5.4.md) · [MP4](runs/5.4/run.mp4) · [Журнал](runs/5.4/events.jsonl) | 2 |
 | step-22 | [6.1 · Записуйте події без секретів](steps/6.1.mjs) | [Промпт](prompts/6.1.md) · [MP4](runs/6.1/run.mp4) · [Журнал](runs/6.1/events.jsonl) | 1 |
+| step-23 | [6.2 · Зв’яжіть докази за ID](steps/6.2.mjs) | [Промпт](prompts/6.2.md) · [MP4](runs/6.2/run.mp4) · [Журнал](runs/6.2/events.jsonl) | 1 |
