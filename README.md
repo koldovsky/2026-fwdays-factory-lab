@@ -59,3 +59,4 @@ node factory.mjs test 1.2
 | step-12 | [4.2 · Захистіть еталон і holdout](steps/4.2.mjs) | [Промпт](prompts/4.2.md) · [MP4](runs/4.2/run.mp4) · [Журнал](runs/4.2/events.jsonl) | 1 |
 | step-13 | [4.3 · Вимагайте звіт](steps/4.3.mjs) | [Промпт](prompts/4.3.md) · [MP4](runs/4.3/run.mp4) · [Журнал](runs/4.3/events.jsonl) | 1 |
 | step-14 | [4.4 · Вимагайте відтворення](steps/4.4.mjs) | [Промпт](prompts/4.4.md) · [MP4](runs/4.4/run.mp4) · [Журнал](runs/4.4/events.jsonl) | 1 |
+| step-15 | [4.5 · Поєднуйте рівні тестів](steps/4.5.mjs) | [Промпт](prompts/4.5.md) · [MP4](runs/4.5/run.mp4) · [Журнал](runs/4.5/events.jsonl) | 1 |
