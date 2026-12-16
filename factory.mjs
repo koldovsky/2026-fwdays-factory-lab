@@ -6,8 +6,10 @@ import {isDeepStrictEqual} from 'node:util'
 export const sha = bytes => createHash('sha256').update(bytes).digest('hex')
 const file = name => readFileSync(new URL(name,import.meta.url),'utf8')
 const ids = readdirSync(new URL('steps/',import.meta.url)).filter(n=>/^\d\.\d\.mjs$/.test(n)).sort().map(n=>n.slice(0,3))
-export async function run({only, fault, overrides={}}={}) {
+export async function run({only, fault, through, overrides={}}={}) {
   if ((only && !ids.includes(only)) || (fault && !ids.includes(fault))) throw Error('Unknown step')
+  if(through && !ids.includes(through)) throw Error('Unknown final step')
+  if(!overrides || Array.isArray(overrides) || typeof overrides!=='object' || Object.keys(overrides).some(k=>!ids.includes(k))) throw Error('Unknown evidence key')
   const job = Object.freeze({id:'CSV-01',sha:sha(file('parse.mjs')),task:file('task.md'),run:'csv-001'})
   const trace=[]
   for(const id of ids) {
@@ -17,7 +19,7 @@ export async function run({only, fault, overrides={}}={}) {
     const result=await step.check(job,structuredClone(data))
     if(typeof result?.ok!=='boolean'||typeof result.reason!=='string'||!result.reason.trim()) throw Error('Invalid report '+id)
     trace.push({id,...result})
-    if(!result.ok) break
+    if(!result.ok || id===through) break
   }
   const accepted=trace.length>0 && trace.every(t=>t.ok)
   return {job:job.id,sha:job.sha,trace,verdict:accepted?'ACCEPTED':'BLOCKED',release:'WAIT_FOR_HUMAN'}
