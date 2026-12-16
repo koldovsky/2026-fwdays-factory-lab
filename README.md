@@ -49,3 +49,4 @@ node factory.mjs test 1.2
 | step-02 | [1.2 · Дайте кожній вимозі тест](steps/1.2.mjs) | [Промпт](prompts/1.2.md) · [MP4](runs/1.2/run.mp4) · [Журнал](runs/1.2/events.jsonl) | 1 |
 | step-03 | [1.3 · Плануйте за ризиком](steps/1.3.mjs) | [Промпт](prompts/1.3.md) · [MP4](runs/1.3/run.mp4) · [Журнал](runs/1.3/events.jsonl) | 1 |
 | step-04 | [2.1 · Зберігайте рішення в Git](steps/2.1.mjs) | [Промпт](prompts/2.1.md) · [MP4](runs/2.1/run.mp4) · [Журнал](runs/2.1/events.jsonl) | 1 |
+| step-05 | [2.2 · Обмежуйте контекст](steps/2.2.mjs) | [Промпт](prompts/2.2.md) · [MP4](runs/2.2/run.mp4) · [Журнал](runs/2.2/events.jsonl) | 1 |
