@@ -65,3 +65,4 @@ node factory.mjs test 1.2
 | step-18 | [5.1 · Розділяйте повноваження](steps/5.1.mjs) | [Промпт](prompts/5.1.md) · [MP4](runs/5.1/run.mp4) · [Журнал](runs/5.1/events.jsonl) | 1 |
 | step-19 | [5.2 · Ізолюйте робоче місце](steps/5.2.mjs) | [Промпт](prompts/5.2.md) · [MP4](runs/5.2/run.mp4) · [Журнал](runs/5.2/events.jsonl) | 1 |
 | step-20 | [5.3 · Прив’яжіть дозвіл до SHA](steps/5.3.mjs) | [Промпт](prompts/5.3.md) · [MP4](runs/5.3/run.mp4) · [Журнал](runs/5.3/events.jsonl) | 1 |
+| step-21 | [5.4 · Захистіть правила CI](steps/5.4.mjs) | [Промпт](prompts/5.4.md) · [MP4](runs/5.4/run.mp4) · [Журнал](runs/5.4/events.jsonl) | 2 |
