@@ -78,3 +78,4 @@ node factory.mjs test 1.2
 | step-31 | [8.3 · Призначте власника правила](steps/8.3.mjs) | [Промпт](prompts/8.3.md) · [MP4](runs/8.3/run.mp4) · [Журнал](runs/8.3/events.jsonl) | 1 |
 | step-32 | [9.1 · Фіксуйте умови порівняння](steps/9.1.mjs) | [Промпт](prompts/9.1.md) · [MP4](runs/9.1/run.mp4) · [Журнал](runs/9.1/events.jsonl) | 1 |
 | step-33 | [9.2 · Закріплюйте виправлення](steps/9.2.mjs) | [Промпт](prompts/9.2.md) · [MP4](runs/9.2/run.mp4) · [Журнал](runs/9.2/events.jsonl) | 1 |
+| step-34 | [9.3 · Вимірюйте внесок перевірки](steps/9.3.mjs) | [Промпт](prompts/9.3.md) · [MP4](runs/9.3/run.mp4) · [Журнал](runs/9.3/events.jsonl) | 1 |
