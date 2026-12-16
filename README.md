@@ -71,3 +71,4 @@ node factory.mjs test 1.2
 | step-24 | [6.3 · Рахуйте ціну приймання](steps/6.3.mjs) | [Промпт](prompts/6.3.md) · [MP4](runs/6.3/run.mp4) · [Журнал](runs/6.3/events.jsonl) | 1 |
 | step-25 | [6.4 · Звіряйте панель із логом](steps/6.4.mjs) | [Промпт](prompts/6.4.md) · [MP4](runs/6.4/run.mp4) · [Журнал](runs/6.4/events.jsonl) | 1 |
 | step-26 | [7.1 · Класифікуйте весь патч](steps/7.1.mjs) | [Промпт](prompts/7.1.md) · [MP4](runs/7.1/run.mp4) · [Журнал](runs/7.1/events.jsonl) | 1 |
+| step-27 | [7.2 · Репетируйте відкат](steps/7.2.mjs) | [Промпт](prompts/7.2.md) · [MP4](runs/7.2/run.mp4) · [Журнал](runs/7.2/events.jsonl) | 1 |
