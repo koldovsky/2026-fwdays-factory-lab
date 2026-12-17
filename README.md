@@ -12,10 +12,36 @@
 
 ~~~sh
 git clone https://github.com/koldovsky/2026-fwdays-factory-lab.git factory-lab
-node factory-lab/setup.mjs
+node factory-lab/lesson.mjs start
 ~~~
 
-Потрібні Git, Node.js 24+, npm і мережа. Python 3 потрібен для 9.4. Скрипт встановить залежності та Chromium в робочому середовищі, збере стенд і перевірить очікувану відмову контролера. Після CSV-01 READY перейдіть у csv-01/start. Крок розпакування нижче повторювати не потрібно.
+Потрібні Git, Node.js 24+, npm і мережа. Python 3 потрібен для 9.4. Скрипт встановить залежності й Chromium та покаже помилку split. Усі команди виконуйте з тієї самої батьківської теки. Кожний промпт додає перевірений код із клону до csv-01.
+
+[Усі промпти за номерами слайдів](lesson-prompts.json)
+
+~~~sh
+node factory-lab/lesson.mjs structure
+node factory-lab/lesson.mjs controller
+node factory-lab/lesson.mjs worker
+node factory-lab/lesson.mjs 1
+node factory-lab/lesson.mjs 2
+node factory-lab/lesson.mjs sha
+node factory-lab/lesson.mjs 3
+node factory-lab/lesson.mjs budget
+node factory-lab/lesson.mjs 4
+node factory-lab/lesson.mjs mutation
+node factory-lab/lesson.mjs 5
+node factory-lab/lesson.mjs 6
+node factory-lab/lesson.mjs 7
+node factory-lab/lesson.mjs 8
+node factory-lab/lesson.mjs 9
+node factory-lab/lesson.mjs width
+node factory-lab/lesson.mjs retry
+~~~
+
+Крок worker застосовує записану правку та створює локальний коміт. Замість групи можна додавати її принципи по одному, наприклад 1.1, 1.2, 1.3. Для повтору з нуля відкрийте іншу порожню теку. Для окремої репетиції з готовим контролером у новому середовищі залишено node factory-lab/setup.mjs. Далі описано альтернативний ручний маршрут.
+
+Для наскрізної перевірки з клону запустіть `node rehearse.mjs`. Скрипт завантажить нову копію в тимчасову теку, виконає команди з 18 промптів і залишить результати для перегляду.
 
 ## Етап 0 · від помилки до перевіреної версії
 
